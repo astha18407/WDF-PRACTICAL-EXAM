@@ -1,0 +1,211 @@
+* {
+    box-sizing: border-box;
+}
+
+body 
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+header 
+{
+    background-color: #17365d;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 
+{
+    margin: 0;
+}
+
+nav 
+{
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #3498db;
+}
+
+.overview {
+    text-align: center;
+    padding: 30px;
+}
+
+.overview h2 {
+    color: #17365d;
+}
+
+.events-section {
+    padding: 20px 50px;
+}
+
+.events-section h2,
+.registration-section h2,
+.faq-section h2 {
+    text-align: center;
+    color: #17365d;
+    margin-bottom: 25px;
+}
+
+.events {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.event-card {
+    background-color: white;
+    width: 45%;
+    min-height: 280px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #ccc;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px #aaa;
+}
+
+.event-card h3 {
+    color: #17365d;
+}
+
+.event-card p {
+    line-height: 1.5;
+}
+
+.event-card button,
+.form-buttons input {
+    background-color: #17365d;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.event-card button:hover,
+.form-buttons input:hover {
+    background-color: #3498db;
+}
+
+.registration-section {
+    background-color: white;
+    padding: 40px 50px;
+    margin-top: 30px;
+}
+
+form {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.gender {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.gender label {
+    font-weight: normal;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.form-buttons input[type="reset"] {
+    background-color: #777;
+}
+
+.form-buttons input[type="reset"]:hover {
+    background-color: #555;
+}
+
+.faq-section {
+    padding: 40px 50px;
+}
+
+.faq {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.faq-item {
+    width: 45%;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.faq-item h3 {
+    color: #17365d;
+    margin-top: 0;
+}
+
+.faq-item p {
+    background-color: #eef4fa;
+    padding: 12px;
+    margin-bottom: 0;
+    border-radius: 5px;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 7px;
+}
